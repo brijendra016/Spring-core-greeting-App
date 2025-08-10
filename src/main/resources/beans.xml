@@ -1,0 +1,22 @@
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+ 
+   <bean id="Student" class="com.model.Student">
+    <!-- Define a bean named "customer" of class "com.model.Customer" -->
+        <!-- Set the property "sno" with the value "1234567890" -->
+        <!-- Set the property "name" with the value "Isha" -->
+        <property name="name" value="Brijendra"></property>
+        <property name="email" value="Brijendra@gmail.com"></property>
+         <property name="add" ref="Address" />
+        
+    </bean>
+    <bean id="Address" class="com.model.Address">
+        <property name="DoorNo" value="100"></property>
+        <property name="Locality" value="MG Road"></property>
+        <property name="city" value="Hyderabad"></property>
+        
+    </bean>
+    </beans>
